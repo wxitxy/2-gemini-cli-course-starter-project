@@ -1,0 +1,1 @@
+# 2-gemini-cli-course-starter-project
